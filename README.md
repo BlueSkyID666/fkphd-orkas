@@ -1,6 +1,6 @@
 # fkphd · 博士工具合集 Awesome PhD Tools
 
-[**fkphd.com**](https://fkphd.com) 是我为做科研的同学搭建的 AI 调研和在线笔记工具，提供免费使用额度，现已开放[校外注册](https://fkphd.com/register)。
+[**fkphd.com**](https://fkphd.com) 是我为有需要进行社科调研和科研本校phd们搭建的 AI 笔记工具，里面提供了Antigravity, Codex cli, Grok build使用额度。已在校内开放了6个月。现已开放[校外注册](https://fkphd.com/register)，提供免费使用额度。
 
 这份清单整理了博士期间用过或关注过的科研工具，涵盖 AI 辅助阅读、文献检索、笔记、论文写作和数据分析。部分工具提供免费版或免费额度，具体以各工具官网为准。
 
